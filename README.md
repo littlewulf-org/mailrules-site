@@ -1,0 +1,2 @@
+# mailrules-site
+static site
